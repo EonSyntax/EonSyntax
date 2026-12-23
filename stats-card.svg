@@ -1,0 +1,30 @@
+<svg width="495" height="210" viewBox="0 0 495 210" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <style>
+    .header { font: 600 18px 'Segoe UI', Ubuntu, Sans-Serif; fill: #f0b429; }
+    .stat { font: 600 14px 'Segoe UI', Ubuntu, 'Helvetica Neue', Sans-Serif; fill: #ffffff; }
+    .bold { font-weight: 700; }
+    .rank-text { font: 800 24px 'Segoe UI', Ubuntu, Sans-Serif; fill: #ffffff; }
+  </style>
+  <rect x="0.5" y="0.5" rx="4.5" height="209" width="494" fill="#000000" stroke="#e4e2e2"/>
+  <text x="25" y="42" class="header">Emmanuel Adebanji | EonSyntax;'s GitHub Stats</text>
+  
+  <text x="25" y="84" class="stat bold">Total Stars Earned:</text>
+  <text x="230" y="84" class="stat bold">2</text>
+  <text x="25" y="109" class="stat bold">Total Commits (all time):</text>
+  <text x="230" y="109" class="stat bold">1074</text>
+  <text x="25" y="134" class="stat bold">Total PRs:</text>
+  <text x="230" y="134" class="stat bold">31</text>
+  <text x="25" y="159" class="stat bold">Total Issues:</text>
+  <text x="230" y="159" class="stat bold">1</text>
+  <text x="25" y="184" class="stat bold">Contributed to (all time):</text>
+  <text x="230" y="184" class="stat bold">46</text>
+  <g transform="translate(395, 118)">
+    <circle cx="0" cy="0" r="40" stroke="#4a370d" stroke-width="6" fill="none"/>
+    <circle cx="0" cy="0" r="40" stroke="#f0b429" stroke-width="6" fill="none"
+      stroke-linecap="round"
+      stroke-dasharray="251.33"
+      stroke-dashoffset="50.27"
+      transform="rotate(-90)"/>
+    <text x="0" y="8" text-anchor="middle" class="rank-text">A+</text>
+  </g>
+</svg>
