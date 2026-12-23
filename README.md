@@ -132,12 +132,12 @@
 </div>
 
 # 📊 GitHub Stats:
-![](https://github-readme-stats.vercel.app/api?username=EonSyntax&theme=vision-friendly-dark&hide_border=false&include_all_commits=true&count_private=true) <br/>
+![](https://github-readme-stats.vercel.app/api?username=EonSyntax&theme=vision-friendly-dark&hide_border=false&include_all_commits=true&count_private=true&disable_animations=true&v=3) <br/>
 ![](https://nirzak-streak-stats.vercel.app/?user=EonSyntax&theme=vision-friendly-dark&hide_border=false) <br/>
 ![](https://github-readme-stats.vercel.app/api/top-langs/?username=EonSyntax&theme=vision-friendly-dark&hide_border=false&include_all_commits=true&count_private=true&layout=compact)
 
 ## 🏆 GitHub Trophies
-![](https://github-profile-trophy.vercel.app/?username=EonSyntax&theme=radical&no-frame=false&no-bg=true&margin-w=4&v=2)
+![](https://github-profile-trophy.vercel.app/?username=EonSyntax&theme=radical&no-frame=false&no-bg=true&margin-w=4)
 
 ### ✍ Random Dev Quote
 ![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical)
