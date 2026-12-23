@@ -21,7 +21,8 @@ jobs:
           STATS_TOKEN: ${{ secrets.STATS_TOKEN }}
       - run: |
           git config user.name "github-actions[bot]"
-          git config user.email "41898282+github-actions[bot]@https://github.com"
+          BOT_EMAIL="41898282+github-actions[bot]@users.""noreply.""github.com"
+          git config user.email "$BOT_EMAIL"
           git add stats-card.svg
           git diff --cached --quiet || git commit -m "chore: update all-time stats card"
           git push
