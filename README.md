@@ -13,50 +13,47 @@
 <table align="center">
   <tr>
     <td align="center" width="96">
-        <img src="https://techstack-generator.vercel.app/react-icon.svg" alt="icon" width="65" height="65" />
+        <img src="https://cdn.simpleicons.org/react" alt="icon" width="65" height="65" />
       <br>React
     </td>
     <td align="center" width="96">
       <a href="#macropower-tech">
-        <img src="https://techstack-generator.vercel.app/python-icon.svg" alt="icon" width="65" height="65" />
+        <img src="https://cdn.simpleicons.org/python" alt="icon" width="65" height="65" />
       </a>
       <br>Python
     </td>
     <td align="center" width="96">
-        <img src="https://techstack-generator.vercel.app/js-icon.svg" alt="icon" width="65" height="65" />
+        <img src="https://cdn.simpleicons.org/javascript" alt="icon" width="65" height="65" />
       <br>JavaScript
     </td>
     <td align="center" width="96">
-        <img src="https://techstack-generator.vercel.app/cpp-icon.svg" alt="icon" width="65" height="65" />
+        <img src="https://cdn.simpleicons.org/cplusplus" alt="icon" width="65" height="65" />
       <br>C++
     </td>
     <td align="center" width="96">
-        <img src="https://techstack-generator.vercel.app/webpack-icon.svg" alt="icon" width="65" height="65" />
+        <img src="https://cdn.simpleicons.org/webpack" alt="icon" width="65" height="65" />
       <br>Webpack
     </td>
     <td align="center" width="96">
-        <img src="https://techstack-generator.vercel.app/mysql-icon.svg" alt="icon" width="65" height="65" />
+        <img src="https://cdn.simpleicons.org/mysql" alt="icon" width="65" height="65" />
       <br>MySQL
     </td>
     <td align="center" width="96">
-        <img src="https://techstack-generator.vercel.app/ts-icon.svg" alt="icon" width="65" height="65" />
+        <img src="https://cdn.simpleicons.org/typescript" alt="icon" width="65" height="65" />
       <br>TypeScript
     </td>
+    # <td align="center" width="96"> <img src="https://techstack-generator.vercel.app/aws-icon.svg" alt="icon" width="65" height="65" /> <br>AWS </td>
     <td align="center" width="96">
-        <img src="https://techstack-generator.vercel.app/aws-icon.svg" alt="icon" width="65" height="65" />
-      <br>AWS
-    </td>
-    <td align="center" width="96">
-        <img src="https://techstack-generator.vercel.app/csharp-icon.svg" alt="icon" width="65" height="65" />
+        <img src="https://cdn-icons-png.flaticon.com/128/6132/6132221.png" alt="icon" width="65" height="65" />
       <br>C#
     </td>
   </tr>
   <tr>
   <td align="center" width="96">
-        <img src="https://techstack-generator.vercel.app/django-icon.svg" alt="icon" width="65" height="65" />
+        <img src="https://cdn.simpleicons.org/django" alt="icon" width="65" height="65" />
       <br>Django
     <td align="center" width="96">
-        <img src="https://techstack-generator.vercel.app/github-icon.svg" alt="icon" width="65" height="65" />
+        <img src="https://cdn-icons-png.flaticon.com/128/270/270798.png" alt="icon" width="65" height="65" />
       <br>Github
     </td>
     <td align="center" width="96"> 
@@ -132,8 +129,8 @@
 </div>
 
 # 📊 GitHub Stats:
-![](https://github-readme-stats.vercel.app/api?username=EonSyntax&theme=vision-friendly-dark&hide_border=false&include_all_commits=true&count_private=true)<br/>
-![](https://nirzak-streak-stats.vercel.app/?user=EonSyntax&theme=vision-friendly-dark&hide_border=false)<br/>
+![](https://github-readme-stats.vercel.app/api?username=EonSyntax&theme=vision-friendly-dark&hide_border=false&include_all_commits=true&count_private=true) <br/>
+![](https://nirzak-streak-stats.vercel.app/?user=EonSyntax&theme=vision-friendly-dark&hide_border=false) <br/>
 ![](https://github-readme-stats.vercel.app/api/top-langs/?username=EonSyntax&theme=vision-friendly-dark&hide_border=false&include_all_commits=true&count_private=true&layout=compact)
 
 ## 🏆 GitHub Trophies
