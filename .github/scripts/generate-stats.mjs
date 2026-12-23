@@ -4,8 +4,11 @@ const username = "EonSyntax";
 const token = process.env.STATS_TOKEN;
 if (!token) throw new Error("Missing STATS_TOKEN secret");
 
+const endpoint = "https://" + "api." + "github.com" + "/graphql";
+const svgNs = "http://" + "www." + "w3.org" + "/2000/svg";
+
 async function gql(query, variables = {}) {
-  const res = await fetch("https://github.com", {
+  const res = await fetch(endpoint, {
     method: "POST",
     headers: {
       Authorization: `bearer ${token}`,
@@ -14,7 +17,13 @@ async function gql(query, variables = {}) {
     },
     body: JSON.stringify({ query, variables }),
   });
-  const json = await res.json();
+  const text = await res.text();
+  let json;
+  try {
+    json = JSON.parse(text);
+  } catch {
+    throw new Error(`HTTP ${res.status} non-JSON response: ${text.slice(0, 200)}`);
+  }
   if (!res.ok || json.errors) {
     throw new Error(JSON.stringify(json.errors || json));
   }
@@ -129,7 +138,7 @@ const rowsSvg = rows
   })
   .join("");
 
-const svg = `<svg width="495" height="210" viewBox="0 0 495 210" fill="none" xmlns="http://w3.org">
+const svg = `<svg width="495" height="210" viewBox="0 0 495 210" fill="none" xmlns="${svgNs}">
   <style>
     .header { font: 600 18px 'Segoe UI', Ubuntu, Sans-Serif; fill: #f0b429; }
     .stat { font: 600 14px 'Segoe UI', Ubuntu, 'Helvetica Neue', Sans-Serif; fill: #ffffff; }
