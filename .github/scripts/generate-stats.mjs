@@ -121,12 +121,13 @@ const title = `${user.name || username}'s GitHub Stats`
   .replaceAll("<", "&lt;")
   .replaceAll(">", "&gt;");
 
+const currentYear = new Date().getFullYear();
 const rows = [
   ["Total Stars Earned:", stars],
-  ["Total Commits (all time):", totalCommits],
+  ["Total Commits for ${currentYear}:", totalCommits],
   ["Total PRs:", totalPRs],
   ["Total Issues:", totalIssues],
-  ["Contributed to (all time):", contributedTo],
+  ["Contributed to ${currentYear}:", contributedTo],
 ];
 
 const rowsSvg = rows
