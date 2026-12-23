@@ -132,7 +132,7 @@
 </div>
 
 # 📊 GitHub Stats:
-![](https://github-readme-stats.vercel.app/api?username=EonSyntax&theme=vision-friendly-dark&hide_border=false&include_all_commits=true&count_private=true) <br/>
+![](https://github-readme-stats.vercel.app/api?username=EonSyntax&theme=vision-friendly-dark&hide_border=false&include_all_commits=false&count_private=true&disable_animations=true&v=3) ) <br/>
 ![](https://nirzak-streak-stats.vercel.app/?user=EonSyntax&theme=vision-friendly-dark&hide_border=false) <br/>
 ![](https://github-readme-stats.vercel.app/api/top-langs/?username=EonSyntax&theme=vision-friendly-dark&hide_border=false&include_all_commits=true&count_private=true&layout=compact)
 
