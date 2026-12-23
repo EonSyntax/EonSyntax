@@ -42,7 +42,10 @@
         <img src="https://cdn.simpleicons.org/typescript" alt="icon" width="65" height="65" />
       <br>TypeScript
     </td>
-    # <td align="center" width="96"> <img src="https://techstack-generator.vercel.app/aws-icon.svg" alt="icon" width="65" height="65" /> <br>AWS </td>
+    <td align="center" width="96"> 
+      <img src="https://www.svgrepo.com/show/448266/aws.svg" alt="icon" width="65" height="65" /> 
+      <br>AWS 
+    </td>
     <td align="center" width="96">
         <img src="https://cdn-icons-png.flaticon.com/128/6132/6132221.png" alt="icon" width="65" height="65" />
       <br>C#
@@ -134,7 +137,7 @@
 ![](https://github-readme-stats.vercel.app/api/top-langs/?username=EonSyntax&theme=vision-friendly-dark&hide_border=false&include_all_commits=true&count_private=true&layout=compact)
 
 ## 🏆 GitHub Trophies
-![](https://github-profile-trophy.vercel.app/?username=EonSyntax&theme=radical&no-frame=false&no-bg=true&margin-w=4)
+![](https://github-profile-trophy.vercel.app/?username=EonSyntax&theme=radical&no-frame=false&no-bg=true&margin-w=4&v=2)
 
 ### ✍ Random Dev Quote
 ![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical)
