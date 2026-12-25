@@ -11,13 +11,13 @@
   <text x="25" y="84" class="stat bold">Total Stars Earned:</text>
   <text x="230" y="84" class="stat bold">2</text>
   <text x="25" y="109" class="stat bold">Total Commits for ${currentYear}:</text>
-  <text x="230" y="109" class="stat bold">1075</text>
+  <text x="230" y="109" class="stat bold">1076</text>
   <text x="25" y="134" class="stat bold">Total PRs:</text>
   <text x="230" y="134" class="stat bold">31</text>
   <text x="25" y="159" class="stat bold">Total Issues:</text>
   <text x="230" y="159" class="stat bold">1</text>
   <text x="25" y="184" class="stat bold">Contributed to ${currentYear}:</text>
-  <text x="230" y="184" class="stat bold">46</text>
+  <text x="230" y="184" class="stat bold">45</text>
   <g transform="translate(395, 118)">
     <circle cx="0" cy="0" r="40" stroke="#4a370d" stroke-width="6" fill="none"/>
     <circle cx="0" cy="0" r="40" stroke="#f0b429" stroke-width="6" fill="none"
